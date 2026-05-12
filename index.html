@@ -121,12 +121,15 @@
   .stat-chip.navy .stat-val { color: var(--primary); }
   .stat-chip.red .stat-val { color: var(--red); }
 
-  /* ── BLACK MAP SQUARE ─────────────────── */
+  /* ── MAP VIDEO ────────────────────────── */
   .map-square {
     width: 100%; aspect-ratio: 16/9; background: #000;
     border-radius: var(--radius); overflow: hidden;
     display: flex; align-items: center; justify-content: center;
     position: relative;
+  }
+  .map-square video {
+    width: 100%; height: 100%; object-fit: cover; display: block;
   }
   .map-square-label {
     position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);
@@ -386,8 +389,9 @@
   </div>
   <div class="scroll-area">
     <div class="content">
-      <!-- 3D Map BLACK SQUARE -->
+      <!-- 3D Map Video -->
       <div class="map-square">
+        <video src="./floor.mp4" autoplay loop muted playsinline></video>
         <div class="map-square-label">3D Map — AI View</div>
       </div>
 
@@ -528,6 +532,7 @@
       </div>
       <!-- Map black square for chair location -->
       <div class="map-square" style="aspect-ratio:4/3;">
+        <video src="./floor.mp4" autoplay loop muted playsinline></video>
         <div class="map-square-label">Live Location — 3D View</div>
       </div>
 
@@ -813,6 +818,7 @@
       </div>
       <!-- Map -->
       <div class="map-square">
+        <video src="./floor.mp4" autoplay loop muted playsinline></video>
         <div class="map-square-label">Route View — 3D Map</div>
       </div>
       <button class="btn btn-primary btn-full" onclick="go('s-transport-deliver')">✓ Accept Task</button>
